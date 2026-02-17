@@ -1,0 +1,6 @@
+C:\Users\ksaha\source\repos\MyTextLibrary\MyTextLibrary\bin\Debug\MyTextLibrary.dll
+C:\Users\ksaha\source\repos\MyTextLibrary\MyTextLibrary\bin\Debug\MyTextLibrary.pdb
+C:\Users\ksaha\source\repos\MyTextLibrary\MyTextLibrary\obj\Debug\MyTextLibrary.csproj.AssemblyReference.cache
+C:\Users\ksaha\source\repos\MyTextLibrary\MyTextLibrary\obj\Debug\MyTextLibrary.csproj.CoreCompileInputs.cache
+C:\Users\ksaha\source\repos\MyTextLibrary\MyTextLibrary\obj\Debug\MyTextLibrary.dll
+C:\Users\ksaha\source\repos\MyTextLibrary\MyTextLibrary\obj\Debug\MyTextLibrary.pdb
